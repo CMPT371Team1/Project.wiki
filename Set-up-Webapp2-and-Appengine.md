@@ -19,7 +19,23 @@ Make sure you are using python version 2.7 and also pip you using is for python 
 
 `sudo pip2 install pyyaml`
 
-Now to run the server, run the command
+Now I used pyCharm to setup it ( I tried using IntelliJ, But couldn't make it work, I will look more into it later)
 
+Somehow google app engine wasn't on PATH for me, so either you can modify PYTHON_PATH variable or 
+In pyCharm,
+Preferences
+   Search for interpreter
+      Project structure
+      Add content root
+      locate where google_appengine was installed
+
+Now to run the server, run the command
+Open Terminal on in pyCharm
 `dev_appserver.py app.yaml`
+ 
+
+
+
+
+
 
