@@ -55,16 +55,17 @@ class CreateUser(BaseHandler):
         @pre-cond: Expecting keys to be email, firstName, lastName,
                    password, confirmedPassword, phone1, phone2(optional),
                    city, postalCode. If any of these is not present an
-                   appropriate error and status code 40 is returned.
+                   appropriate error and status code 400 is returned.
 
                    password and ConfirmedPassword are expected to be equal then
                    if not then appropriate missing_invalid_parameter_error is
                    returned.
 
                    If email already exists, then an error is returned.
-        @post-cond: An user with provided information is created in the
-                    database. Token and userId is returned as an response
+        @post-cond: A user with provided information is created in the
+                    database. Token and userId is returned as a response
                     object.
+        @response-api: If preconditions are satisfied, then a response object with keys, userId and token are        returned with the status of 200 ( success ).
     """
 ```
 
