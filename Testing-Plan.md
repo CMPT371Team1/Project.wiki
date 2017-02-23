@@ -1,7 +1,7 @@
 ### Front-End
 We originally planned to use Jasmine to unit test the front end code, but we ran into issues with Angular2 and its strong reliance on dependency injection. This means that we cannot simply import and run methods as is possible in other object oriented systems.
 
-In ID1 we established difficulties with integration of our different technologies as a substantial risk, and we went forward with our contingency plan. After consulting Dr. Osgood, we decided to create a separate test build which will load the app from a test page instead of the normal entry point. This test page will have its dependencies passed in through the constructor, and will call the `run()` functions that contain sets of unit tests. The assertions thrown in these test classes will then crash the app and print their error message.
+In ID1 we established difficulties with integration of our different technologies as a substantial risk, and we went forward with our contingency plan. After consulting Dr. Osgood, we decided to create a separate test build which will load the app from a test page instead of the normal entry point. This test page will have its dependencies passed in through the constructor, and will call the `run()` functions that contain sets of unit tests. The assertions thrown in these test classes will then crash the app and print their error messages.
 
 
 ### Back-End
